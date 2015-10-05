@@ -5,6 +5,7 @@ Fixed Midset (Fixed theory of intelligent)
 * Believes their basic abilities, talents,and intelligence are fixed traits.
 * Believes success is base on innate ability
 * Seeing failure as negative on their basic ability
+
 Growth Mindset (Incremental theory of intelligent)
 * Understand that their talents and abilities and develop through effort, handwork and training
 * Likely to working hard despite setbacks
