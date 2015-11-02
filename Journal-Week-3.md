@@ -1,6 +1,6 @@
-Journal Week 3 - Tutorial 
+#### Journal Week 3 - Tutorial 
 
-How to Connect An IBOutlet to an UIView?
+#### How to Connect An IBOutlet to an UIView?
 
 "The IB in IBOulet stands for Interface Builder; there are different attributes such as IBAction, and IBInspectable. These declarations are used to synchronize with Xcode. You connect the attributes to property declaration of a class." - The Swift Programming Language(Swift 2.1)
 
