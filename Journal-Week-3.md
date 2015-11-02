@@ -4,7 +4,7 @@
 
 "The IB in IBOulet stands for Interface Builder; there are different attributes such as IBAction, and IBInspectable. These declarations are used to synchronize with Xcode. You connect the attributes to property declaration of a class." - The Swift Programming Language(Swift 2.1)
 
-To start:
+#### To start:
 1. First chose Create New Xcode Project.
 2. Create a Single View Project and click "next", then give your file a name and safe it somewhere that you will remembered. Click "next".
 3. To the left hand side of the screen you will see the file that you've just created showing: viewController.swift, and Main.Storyboard. "viewController.swift" will be your UIView that you will be connecting the IBOutlet with the storyboard.
